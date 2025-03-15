@@ -40,7 +40,7 @@ ComfyUI のブラウザのタブを複製してサンプルの `*.png` を読み
 ## お手軽 LoRA 駆動動画生成
 
 1. Civitai などで [気になる Wan 用 LoRA](https://civitai.com/search/models?baseModel=Wan%20Video&modelType=LORA&sortBy=models_v9) を探します。
-2. [EasyReforge](https://github.com/Zuntan03/EasyReforge) などで Civitai サンプル画像に似た画像を生成します。
+2. [EasyReforge](https://github.com/Zuntan03/EasyReforge) などで Civitai サンプル動画に似た画像を生成します。
 	- 荒い画像でよいので構図参考用画像を用意して、Anytest などの ControlNet を `Ending Control Step: 0.1 ~ 0.3` ぐらいで軽く使うと楽です。
 3. ダウンロードした LoRA を `Model/loras/` 以下に保存し、LoRA 作者のプロンプトを利用しつつ動画を生成します。
 	- Wan では T2V 用の LoRA が I2V でも一定の動作をすることが多いようです。
