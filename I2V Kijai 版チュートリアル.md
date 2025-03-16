@@ -9,7 +9,7 @@ Kijai 版の Wan 動画の生成環境で、画像から動画を生成します
 サンプルの内容を確認中に必要なファイルをダウンロードします。
 
 1. EasyWanVideo のインストール先にある、`Sample/_Download.bat` を実行してサンプルをダウンロードします。
-2. `Download/Kijai_I2v480p.bat` を実行しつつ、ダウンロードの待ち時間に `Sample/*.mp4` でどんな動画を生成できるのかを確認します。
+2. `Download/Kijai_I2v.bat` を実行しつつ、ダウンロードの待ち時間に `Sample/*.mp4` でどんな動画を生成できるのかを確認します。
 	- サンプルでは主に [Wan 用 LoRA](https://civitai.com/search/models?baseModel=Wan%20Video&modelType=LORA&sortBy=models_v9) を使って動きを制御しています。
 	- また、ダウンロード中に以下のチートシートも確認ください。  
 ![](https://raw.githubusercontent.com/wiki/Zuntan03/EasyWanVideo/man/I2vAllInfo.webp)  
@@ -51,6 +51,7 @@ EasyWanVideo で用意しているワークフローは、EasyWanVideo 更新時
 	- `画像からのプロンプト生成` を有効にすると、アニメーションが控えめになり破綻しにくくなる模様です。
 6. LoRA を利用したい場合は、`LoRA の有効・無効` ノードで `LoRA 1~3` ノードを有効にして、LoRA ファイルや強度を指定します。
 	- `右クリック View LoRA Info で 情報表示（生成に影響無し）` ノードで LoRA を選択して、`View LoRA Info` すると、トリガーワードや Civitai リンクといった LoRA の使い方を確認できます。
+	- 720p 用の LoRA を利用する場合は、動画サイズの長辺を 720 pixel 以上にして、Wan のモデルを 720p 用に切り替えてください。
 7. 右上の `実行` ボタンで生成を開始します。
 	- 動作確認環境では 3秒の 368x480 動画を 5分半、5秒の 432x576 動画を 12分で生成できています。
 
