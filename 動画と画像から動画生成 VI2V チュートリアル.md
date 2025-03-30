@@ -184,6 +184,14 @@ VI2V の元動画では `512px~1024px` のサイズ、`16FPS` の再生速度、
 
 1. `Easy/` の `AudioSeparation` で `Vocal` を分離。
 2. [`Spaces for Audio / Voices`](https://huggingface.co/collections/John6666/spaces-for-audio-voices-6678f5bd5f7d5c8af78f2807) の音声入力を受け付けるスペースなど。
+	- Audio Upload 例
+	[1](https://huggingface.co/spaces/Kit-Lemonfoot/vtuber_rvc_models)
+	[2](https://huggingface.co/spaces/skytnt/moe-tts)、TTS 例
+	[1](https://huggingface.co/spaces/spow12/Style_Bert_VITS2_Demo_visual-novel)
+	[2](https://huggingface.co/spaces/ORI-Muchim/BlueArchiveTTS)
+	[3](https://huggingface.co/spaces/litagin/sbv2_chupa_demo)、
+	[Stable Audio](https://huggingface.co/spaces/artificialguybr/Stable-Audio-Open-Zero)、
+	[Audio separator](https://huggingface.co/spaces/r3gm/Audio_separator)
 3. `Easy/` の `AudioCombine` で平均や加算。
 	- `AudioCombine` の `Expected all tensors to be on the same device, but found at least two devices, cuda:0 and cpu!` エラーは、素材を `AudioSeparation` に通せばとりあえず回避できる。要修正。
 
