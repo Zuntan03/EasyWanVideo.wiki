@@ -36,6 +36,8 @@ SageAttention を利用できない場合は、`低速: spda, 倍速: sageattn�
 
 **生成した動画はまだ素材です！お好みの動画を生成できたら、『[動画の仕上げチュートリアル](https://github.com/Zuntan03/EasyWanVideo/wiki/%E5%8B%95%E7%94%BB%E3%81%AE%E4%BB%95%E4%B8%8A%E3%81%92%E3%83%81%E3%83%A5%E3%83%BC%E3%83%88%E3%83%AA%E3%82%A2%E3%83%AB)』に進みます。**
 
+![](./man/SampleError.webp)
+
 ## ワークフローからの生成
 
 サンプルのワークフローは生成当時のモノであり、内容が古い場合があります。  
