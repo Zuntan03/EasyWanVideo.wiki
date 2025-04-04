@@ -1,5 +1,5 @@
 [Wan Fun Control](https://huggingface.co/alibaba-pai/Wan2.1-Fun-1.3B-Control) で動画と画像から動画を生成する VI2V のチュートリアルです。
-<!-- TODO: 参考動画はこちら。 -->
+参考動画は[こちら](https://x.com/Zuntan03/status/1908099239428993096)。
 
 画像からの動画生成の I2V や、プロンプトからの動画生成の T2V と比べて、VI2V には次の利点があります。
 
