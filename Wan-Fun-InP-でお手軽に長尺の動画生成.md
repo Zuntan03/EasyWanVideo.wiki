@@ -7,7 +7,8 @@ Fun InP 精度向上の恩恵を受ける手法を、簡単で限定的な動き
 
 - `Download\diffusion_models\Kijai\Wan2_1-FunInP-14B_fp8_e4m3fn.bat` でダウンロードできます。
 - **この Wan Fun InP 14B モデルでは、`Wan I2V 14B (480p?)` 用 の LoRA が利用できるようです。**
-	- LoRA の相性によって効きやすさが異なるようです。
+	- LoRA の相性によって効きやすさが異なるようで、十分な効果がでない LoRA も多いようです。
+		- LoRA の強度を高めることで、なんとか効果を得られる LoRA もあるようです。
 - 品質向上を謳う [Wan2.1-Fun-Reward-LoRAs](https://huggingface.co/alibaba-pai/Wan2.1-Fun-Reward-LoRAs) が利用できます。
 	- `Download\loras\Fun\FunInP_14B_RewardHps.bat` などでダウンロードできます。
 	- 絵がリアル調に寄せられるため、イラスト調では重みを `0.5` などに抑えて利用するのが良いかもしれません。
