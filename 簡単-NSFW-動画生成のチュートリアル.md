@@ -12,7 +12,9 @@
 ## ファイルのダウンロード
 
 1. EasyWanVideo のインストール先にある、`Download/Kijai_Nsfw.bat` でモデルや LoRA をダウンロードします。
-	- 初回の実行時のみ Civitai API キーの入力が必要です。
+	- 初回の実行時のみコンソール画面の指示に沿って Civitai API キーを入力してください。
+	- `Download/Kijai_Nsfw.bat` はプリセットで利用している LoRA のみをダウンロードします。
+	- **更新で追加された新プリセットの LoRA が見つからない場合も、`Update.bat` 後に `Download/Kijai_Nsfw.bat` でダウンロードします。**
 2. ダウンロード中に `ComfyUi.bat` で EasyWanVideo を起動し、左のフォルダアイコン（`w` キー）の `ワークフロー` にある `Easy/Kijai_NsfwI2v` を開きます。
 3. ワークフローの左の方にある `LoRA プリセット情報` のリンク先サンプル動画を確認します。
 	- リンク先の Civitai では、下の方に画面をスクロールするとサンプル動画を多数確認できます。
