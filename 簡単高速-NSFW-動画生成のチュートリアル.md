@@ -26,7 +26,7 @@
 **`SampleNsfw/_Download.bat` で簡単 NSFW 動画生成のサンプルもダウンロードできますので、こちらも確認ください（注意：既存の `Sample/` とは別のフォルダです）。**  
 
 - **サンプルでは `*.webp` の元画像から `*.png` で動画を生成し、`*.mp4` でループや繋ぎ合わせなどをしています。**
-	- 各 `Part` の `*.png` と `*.mp4` は ComfyUI にドラッグ＆ドロップするとワークフローを確認できます。
+	- `*.png` や `*.mp4` は ComfyUI にドラッグ＆ドロップするとワークフローを確認できます。
 	- `*.webp` には [EasyReforge](https://github.com/Zuntan03/EasyReforge) の PngInfo が付いています。
 		- 手直しの txt2img ControlNet Inpaint などでそのまま生成できない場合もありますが、プロンプトなどの参考にしてください。
 
