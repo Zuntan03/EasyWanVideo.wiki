@@ -29,6 +29,7 @@
 	- `*.png` や `*.mp4` は ComfyUI にドラッグ＆ドロップするとワークフローを確認できます。
 	- `*.webp` には [EasyReforge](https://github.com/Zuntan03/EasyReforge) の PngInfo が付いています。
 		- 手直しの txt2img ControlNet Inpaint などでそのまま生成できない場合もありますが、プロンプトなどの参考にしてください。
+	- `*.png` がない場合は `*.mp4` を読み込んで、`開始画像` の下にある `生成モードの選択` を `動画のループや編集` から `画像から動画` に変更して、`開始画像` に `*_StartImage.webp` を読み込んで生成します。
 
 ## 画像からの動画生成
 
